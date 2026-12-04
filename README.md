@@ -1,7 +1,7 @@
 
 # Mobile Sales Analysis Dashboard | Power BI
 
-![Mobile Sales Dashboard](Screenshots/Dashboard.png)
+![Mobile Sales Dashboard](Mobile_Sales_Analysis_Dashboard.png)
 
 ## 1. Project Overview
 
